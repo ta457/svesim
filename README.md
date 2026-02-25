@@ -1,0 +1,2 @@
+# svesim
+Shadowverse Evolve simulator
